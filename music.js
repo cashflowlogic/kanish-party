@@ -1,8 +1,11 @@
-// Opening page. Tapping the button opens the invitation and starts the YouTube song.
-const cover = document.getElementById('welcome');
+// Opening page. The music starts from the guest's tap.
+const cover = document.getElementById('welcome'), tune = document.getElementById('tune'), mute = document.getElementById('mute');
+const icon = () => mute.textContent = tune.paused ? '🔇' : '🔊';
+tune.onplay = tune.onpause = icon;
 document.body.style.overflow = 'hidden';
 document.getElementById('board').onclick = () => {
-  const id = 'vrAx2wPG9B0'; // change this to use another YouTube video
-  document.getElementById('song').src = `https://www.youtube.com/embed/${id}?autoplay=1&playsinline=1&rel=0&loop=1&playlist=${id}`;
+  tune.play().catch(icon); mute.hidden = false;
   cover.hidden = true; document.body.style.overflow = ''; window.scrollTo(0, 0);
 };
+mute.onclick = () => tune.paused ? tune.play() : tune.pause();
+document.addEventListener('visibilitychange', () => document.hidden && tune.pause());
