@@ -13,54 +13,30 @@
 <meta property="og:url" content="https://cashflowlogic.github.io/kanish-party/">
 <meta property="og:type" content="website">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header class="sky">
   <span class="cloud c1"></span><span class="cloud c2"></span>
-  <span class="balloon b1"></span><span class="balloon b2"></span>
-  <p class="hello">Dear Friends &amp; Family ❤️</p>
-  <h1>FUN TO BE FOUR</h1>
-  <p class="sub">Kanish's 4th Birthday Celebration</p>
-  <p class="sub">Peppa &amp; Kanish on the train 🚂</p>
-  <div class="four" aria-hidden="true">★ 4 ★</div>
-  <div class="scene">
-    <svg class="train" viewBox="0 0 640 190" role="img" aria-label="A colourful birthday train">
-      <defs><g id="w"><circle r="17" fill="#4b4478"/><circle r="6" fill="#ffd966"/></g></defs>
-      <g stroke="#4b4478" stroke-width="4">
-        <rect x="10" y="80" width="120" height="70" rx="14" fill="#ffadc0"/>
-        <rect x="145" y="80" width="120" height="70" rx="14" fill="#ffd966"/>
-        <rect x="280" y="80" width="120" height="70" rx="14" fill="#9fe0c3"/>
-        <rect x="415" y="45" width="80" height="105" rx="10" fill="#b9a7f2"/>
-        <rect x="495" y="90" width="110" height="60" rx="28" fill="#8fd0f5"/>
-        <rect x="550" y="50" width="28" height="40" fill="#ff8fa8"/>
-        <path d="M405 45h100M605 135l28 25h-40" fill="none"/>
-        <rect x="432" y="62" width="46" height="36" rx="8" fill="#fff"/>
-        <path d="M130 135h15m120 0h15m120 0h15"/>
-      </g>
-      <g fill="#fff" stroke="none"><circle cx="70" cy="115" r="22"/><circle cx="205" cy="115" r="22"/><circle cx="340" cy="115" r="22"/></g>
-      <g font-family="Fredoka,sans-serif" font-size="30" font-weight="700" fill="#4b4478" text-anchor="middle"><text x="70" y="126">🎈</text><text x="205" y="126">4</text><text x="340" y="126">🎂</text></g>
-      <use href="#w" x="40" y="160"/><use href="#w" x="100" y="160"/><use href="#w" x="175" y="160"/><use href="#w" x="235" y="160"/><use href="#w" x="310" y="160"/><use href="#w" x="370" y="160"/><use href="#w" x="450" y="160"/><use href="#w" x="530" y="160"/><use href="#w" x="580" y="160"/>
-    </svg>
-    <span class="puff p1"></span><span class="puff p2"></span><span class="puff p3"></span>
-    <div class="track"></div>
-  </div>
-  <div class="puddles" aria-hidden="true"><i></i><span>👢👢</span><i></i></div>
+  <p class="hello">Hello!</p>
+  <h1><span>CHOO CHOO &amp;</span> <span>OINK OINK</span></h1>
+  <p class="sub">All aboard as Kanish turns FOUR!</p>
+  <div class="roll"><img src="images/train.jpg" alt="Peppa Pig and friends riding a train"></div>
 </header>
 <main>
-  <h2>All aboard! You're invited! 🚂</h2>
-  <p>Our little conductor is turning four! Hop on for games, cake, giggles and happy memories with us.</p>
-  <div class="photos">
-    <figure><img src="images/kanish.jpeg" alt="Kanish" style="object-position:top" onerror="this.replaceWith('Kanish’s photo goes here')"></figure>
-  </div>
-  <section class="ticket">
-    <h2>Your train ticket</h2>
-    <p>📅 <b data-k="date"></b><br>🕓 <b data-k="time"></b></p>
-    <p>📍 <b data-k="venue"></b><br><span data-k="address"></span></p>
-    <a id="map" target="_blank" rel="noopener">Open in Google Maps</a>
-    <blockquote data-k="message"></blockquote>
+  <p class="poem">The birthday train is rolling through,<br>With Peppa and friends inviting you!<br>There's laughter, fun and treats in store,<br>Our little piggy is turning FOUR!<br>Hop aboard and join the ride,<br>A birthday adventure awaits inside!</p>
+  <img class="wide" src="images/theme.jpg" alt="Peppa Pig train ride">
+  <section class="pass" aria-label="Train ticket">
+    <div class="stub">🚂 TRAIN TICKET · ADMIT ONE FAMILY</div>
+    <p class="big" data-k="date"></p>
+    <p><b data-k="time"></b> | <b data-k="venue"></b></p>
+    <p>📍 <span data-k="address"></span><br><a id="map" target="_blank" rel="noopener">Open in Google Maps</a></p>
     <button type="button" class="btn" id="open">RSVP Now</button>
   </section>
+  <iframe title="Party music" allow="autoplay *; encrypted-media *" loading="lazy" src="https://embed.music.apple.com/in/album/muddy-puddle-party/1756331881?i=1756331885"></iframe>
+  <p>▶ Tap play for some party music</p>
+  <div class="photos"><figure><img src="images/kanish.jpeg" alt="Kanish" style="object-position:top"></figure></div>
+  <blockquote data-k="message"></blockquote>
 </main>
 <dialog id="dlg" aria-labelledby="ft">
   <button type="button" class="x" id="close" aria-label="Close">✕</button>
@@ -84,7 +60,7 @@
   </form>
   <p id="done" role="status" hidden></p>
 </dialog>
-<script src="config.js"></script>
+<script src="config.js?v=2"></script>
 <script src="script.js"></script>
 </body>
 </html>

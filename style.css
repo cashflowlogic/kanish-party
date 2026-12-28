@@ -48,3 +48,14 @@ form .btn{display:block;margin:auto auto 8px}
 .puddles i{width:28%;max-width:190px;height:30px;border-radius:50%;background:#a9745b;box-shadow:inset 0 5px 0 #8c5c46,-18px -14px 0 -11px #a9745b,20px -18px 0 -12px #a9745b}
 .puddles span{font-size:2.2rem;animation:hop 1.2s ease-in-out infinite alternate}
 @keyframes hop{to{transform:translateY(-14px)}}
+h1 span{display:block;color:#e8603c}h1 span+span{color:#2b7fc4}
+.roll{position:relative;z-index:2;margin:1rem -1rem 0;background:#fff;overflow:hidden;text-align:left}
+.roll img{display:block;width:min(100%,620px);animation:through 9s linear infinite}
+@keyframes through{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}
+.poem{font:500 1.2rem/1.9 Fredoka,system-ui,sans-serif}
+.wide{width:100%;border-radius:20px}
+.pass{margin:2rem 0;padding:0 1rem 1.5rem;background:#fff6cc;border:4px solid #e8603c;border-radius:22px;overflow:hidden}
+.stub{margin:0 -1rem;padding:.7rem;background:#e8603c;color:#fff;font-weight:700;border-bottom:5px dashed #fff}
+.big{font:700 1.6rem Fredoka,system-ui,sans-serif}
+iframe{width:100%;height:175px;border:0;border-radius:14px}
+.photos{margin-top:2rem}
