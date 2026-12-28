@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://cashflowlogic.github.io/kanish-party/">
 <meta property="og:type" content="website">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <div id="welcome">
@@ -21,7 +21,7 @@
   <img src="images/train.jpg" alt="Peppa Pig train">
   <p>Kanish is turning FOUR!</p>
   <button type="button" class="btn" id="board">🚂 All aboard!</button>
-  <p><small>Tap to open your invitation</small></p>
+  <p><small>Tap to open, with music</small></p>
 </div>
 <header class="sky">
   <span class="cloud c1"></span><span class="cloud c2"></span>
@@ -31,8 +31,8 @@
   <div class="roll"><img src="images/train.jpg" alt="Peppa Pig and friends riding a train"></div>
 </header>
 <main>
-  <iframe title="Party music" allow="autoplay *; encrypted-media *" loading="lazy" src="https://embed.music.apple.com/in/album/muddy-puddle-party/1756331881?i=1756331885"></iframe>
-  <p>▶ Tap play for Muddy Puddle Party 🎵</p>
+  <iframe id="song" title="Muddy Puddle Party" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <p>🎵 If the music doesn’t start, tap ▶</p>
   <p class="poem">The birthday train is rolling through,<br>With Peppa and friends inviting you!<br>There's laughter, fun and treats in store,<br>Our little piggy is turning FOUR!<br>Hop aboard and join the ride,<br>A birthday adventure awaits inside!</p>
   <img class="wide" src="images/theme.jpg" alt="Peppa Pig train ride">
   <section class="pass" aria-label="Train ticket">
@@ -69,6 +69,6 @@
 </dialog>
 <script src="config.js?v=2"></script>
 <script src="script.js"></script>
-<script src="music.js?v=2"></script>
+<script src="music.js?v=3"></script>
 </body>
 </html>
